@@ -1,0 +1,1 @@
+window.SIDEBAR_ITEMS = {"fn":["c_func","d_func","gen_witness","polynomial"],"struct":["EndomulScalar"]};

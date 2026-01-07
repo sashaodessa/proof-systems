@@ -1,0 +1,1 @@
+window.SIDEBAR_ITEMS = {"mod":["flat_vector"],"struct":["FlatVector"],"trait":["FlatVectorElem"]};
